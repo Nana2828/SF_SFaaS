@@ -1,0 +1,104 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B.html"
+        ],
+        "createdAt": "2026-11-16T06:25:58.898Z",
+        "reason": "모눈은 공장 배치도(도면) 표면에만 씀. 규칙이 허용하는 map/blueprint 예외이며 시안 B '도면' 방향(후보 비교 페이지에서 사용자가 고른 방향)의 핵심"
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-line.html"
+        ],
+        "createdAt": "2026-11-16T06:36:36.911Z",
+        "reason": "모눈은 라인 흐름 도면 표면에만 씀. B.html과 같은 map/blueprint 예외, 시안 B '도면' 방향"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "gothic\",sans-serif",
+        "files": [
+          "docs/wireframes/후보/index.html"
+        ],
+        "createdAt": "2026-11-16T07:40:23.107Z",
+        "reason": "index.html 글꼴 스택 'Pretendard','Malgun Gothic',sans-serif는 DESIGN.md typography의 Pretendard와 대체 글꼴 Malgun Gothic 그대로. 탐지기가 스택 꼬리를 별도 글꼴로 읽은 오탐"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-slit.html"
+        ],
+        "createdAt": "2026-11-16T08:06:05.605Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-target.html"
+        ],
+        "createdAt": "2026-11-16T08:06:05.730Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-pdm.html"
+        ],
+        "createdAt": "2026-11-16T08:06:05.903Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-press.html"
+        ],
+        "createdAt": "2026-11-16T08:06:06.026Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-paint.html"
+        ],
+        "createdAt": "2026-11-16T08:06:06.128Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-daily.html"
+        ],
+        "createdAt": "2026-11-16T08:06:06.252Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/wireframes/후보/B-alarm.html"
+        ],
+        "createdAt": "2026-11-16T08:06:06.355Z",
+        "reason": "user confirmed 2026-11-16: 시안(docs/wireframes)은 화면 구성 확인용이고 여백·px 수치는 구현에 옮기지 않음. 탭·구간 버튼 묶음 경고이며 시안 여백은 고치지 않는다"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "맑은 고딕",
+        "createdAt": "2026-11-20T02:01:42.776Z",
+        "reason": "Claude 판단: src/lib/replanDoc.ts는 화면이 아니라 Word(.doc) 내려받기용 HTML로, 회사 양식 production-plan-report-template.doc의 글꼴을 그대로 따름 (커밋 498bad3, AI 리포트 담당)"
+      }
+    ]
+  }
+}
